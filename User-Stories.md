@@ -18,65 +18,13 @@ So that I can seamlessly access the site's functionality
 When I enter invalid data on the log-up form:
 I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 So that I can try again without needing to refill forms I entered valid data into.
-Demo User
+# Demo User
 As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
 When I'm on either the /signup or /login pages:
 I can click on a Demo User button to log me in and allow me access as a normal user.
 So that I can test the site's features and functionality without needing to stop and enter credentials.
 Log Out
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-While on any page of the site:
-I can log out of my account and be redirected to a page displaying recent FauxTweets.
-So that I can easily log out to keep my information secure.
-1. FauxTweets
-Create FauxTweets
-As a logged in user, I want to be able to post new FauxTweets.
-When I'm on the /new-fauxtweet page:
-I can write and submit a new FauxTweet.
-So that I can share my thoughts and memes with my friends.
-Viewing FauxTweets
-As a logged in or logged out user, I want to be able to view a selection of the most recent FauxTweets.
-
-When I'm on the /fauxtweets page:
-I can view the ten most recently posted FauxTweets.
-So that I can read and interact with the thoughts and memes of my friends.
-As a logged in or logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-
-When I'm on the /fauxtweets/:id page:
-I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
-Updating FauxTweets
-As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to FauxTweets I have posted.
-So that I can fix any errors I make in my FauxTweets.
-Deleting FauxTweets
-As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a FauxTweet I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
-2. Comments
-Create Comments
-As a logged in user, I want to be able to post new comments.
-When I'm on the /fauxtweets page:
-I should be able to click on the "create comment" button.
-I can write and submit a new comment on a FauxTweet.
-So that I can share my comments with my friends about that FauxTweet.
-Viewing Comments
-As a logged in or logged out user, I want to be able to view a selection of the most recent comments on a FauxTweet.
-When I'm on the /fauxtweets page:
-I can view the ten most recently posted comments.
-So that I can read and interact with the thoughts and memes of my friends.
-Updating Comments
-As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to comments that I have posted.
-So that I can fix any errors I make in my comments.
-Deleting Comments
-As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a Comment I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 
 # Cart
@@ -84,15 +32,15 @@ So that when I realize I shouldn't have publicly said something, I can easily re
 
 ## Create Cart
 * As a logged-in user, I want to be able to add products to my cart.
-* * On the /product/:productId page, there should be an 'Add to Cart' button for adding products.
+* On the /product/:productId page, there should be an 'Add to Cart' button for adding products.
 
 ## Read Cart
 In my navigation bar, I should be able to view my cart in detail (Product(s), Quantity, Subtotal).
 Clicking on the 'View Cart' button should redirect me to /user/:userId/cart, displaying all items in my cart.
 ## Update Cart
 * As a logged-in user, I want to update my cart item in my cart.
-* * Clicking the trash can icon will allow for me to remove item from cart.
+* Clicking the trash can icon will allow for me to remove item from cart.
 
 ## Delete Cart
 * While I'm the logged-in user, I want to be able to delete products from my cart with a delete button.
-* * Clicking 'Delete' should update the subtotal and remove the item(s) from the cart.
+* Clicking 'Delete' should update the subtotal and remove the item(s) from the cart.
