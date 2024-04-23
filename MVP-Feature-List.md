@@ -1,5 +1,5 @@
 # MVP Feature List
-Quick and General Rundown of features available to Rainforest
+
 
 ## Reviews
 * Logged-in users can create, view, edit, and delete their reviews.
@@ -8,6 +8,9 @@ Quick and General Rundown of features available to Rainforest
 ## Cart
 * Logged-in users can create, view, edit, and delete items within their cart.
 * Image Hosting to be fulfilled by Amazon Web Services. 
+
+## Communities
+* Logged-in users can create
 
 ## Search (Bonus)
 * Users regardless of being signed in can search for specific brands and categories based on their interests.
