@@ -1,23 +1,3 @@
-Wireframes (3 minimum. We recommend Home page, a form for Creating/Editing the 1st feature, and perhaps a single instance page for example what does the shopping Cart look like? The individual product page? Etc. Your choice for the 3rd. Use Figma or the bare-bones DrawIO)
-
---------------------------------------------------------------
-|                  AthleteAgora Logo                         |
---------------------------------------------------------------
-|                 Search Bar                                  |
---------------------------------------------------------------
-| Sport Filter | College Filter | Location Filter | Search Button |
---------------------------------------------------------------
-|                   Featured Athletes                         |
---------------------------------------------------------------
-| Athlete Profile 1 | Athlete Profile 2 | Athlete Profile 3   |
-|                  |                  |                    |
---------------------------------------------------------------
-|                    Explore Categories                       |
---------------------------------------------------------------
-| Endorsements | Sponsorships | Appearances | Collaborations  |
---------------------------------------------------------------
-|                  How It Works Section                       |
---------------------------------------------------------------
-|              Testimonials/Success Stories                   |
---------------------------------------------------------------
-|                  Footer (Links, Contact, etc.)              |
+![Screenshot 2024-04-23 at 12 16 40 PM](https://github.com/bcjumpman/Nexus_NIL/assets/32880108/4f4f0717-8483-4b75-bde5-cb2b32c56ede)
+![Screenshot 2024-04-23 at 12 17 01 PM](https://github.com/bcjumpman/Nexus_NIL/assets/32880108/a06334c3-3f30-4d58-ace1-023ef417ac43)
+![Screenshot 2024-04-23 at 12 17 06 PM](https://github.com/bcjumpman/Nexus_NIL/assets/32880108/0552e31b-7ca8-4668-93c1-c6b440c461a2)
